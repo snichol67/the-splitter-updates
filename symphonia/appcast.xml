@@ -3,41 +3,22 @@
   <channel>
     <title>Symphonia</title>
     <item>
-      <title>1.1.4</title>
-      <sparkle:version>30</sparkle:version>
-      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <title>1.2.0</title>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <pubDate>Sun, 22 Nov 2026 15:53:06 -0500</pubDate>
+      <pubDate>Sat, 28 Nov 2026 21:26:07 -0500</pubDate>
       <description><![CDATA[
-        <p><b>Symphonia 1.1.4</b> updates the copyright notice. Nothing else changes.</p>
+        <p><b>Symphonia 1.2</b> walks new users through setting up their server, and fixes albums that could go missing from Album Artists.</p>
         <ul>
-          <li><b>Copyright notice.</b> The About window and the Read Me now say “© 2026 Scott Nichol”, the person who makes Symphonia, in place of “Trendy West End”, the name of the website it comes from.</li>
-        </ul>
-        <p><b>Also new in 1.1.3:</b></p>
-        <ul>
-          <li><b>Odeion's Set List on network players.</b> Symphonia now keeps Odeion's Up Next and Continuous Play for each network player, so a version of Odeion that supports it can add, reorder and remove tracks while music plays there, and every iPhone, iPad, Mac and Apple TV shows the same list. Moving the music to another player takes the whole list with it.</li>
-          <li><b>Streaming hardware waking from standby starts from the beginning.</b> Some gear will respond to play requests even when powered off or in a standby state. Some network streamers such as a Marantz will power up when asked to play. Symphonia now waits for the amp to start for up to two minutes and starts playback when the amp is ready. Players like our Odeion Music app will show that it's waking. Symphonia keeps the amp muted while the startup sequence completes, then starts the track from the beginning unmuted letting you hear the first song uninterrupted. This fixes an issue where Symphonia could give up too soon and leave the album paused a few seconds in, or the opening went unheard.</li>
-          <li><b>Players that get a new IP address keep working.</b> When your router gives a network player, such as a WiiM, a new address, Symphonia now sends it commands at the new address. If a player has just woken from sleep at a new address, Symphonia looks for it straight away and sends the command there. This fixes an issue where playing to a device whose IP address changed could cause playback requests to time out until Symphonia was restarted.</li>
-          <li><b>Music carries on where it was.</b> Moving music to another network player, or starting a track partway in, now continues from the same place. Before, players that take a moment to start a track, such as a WiiM or a Marantz, could ignore the jump and play the track from the beginning.</li>
-        </ul>
-        <p><b>Also new in 1.1.2:</b></p>
-        <ul>
-          <li><b>Renamed players show their new name.</b> When you rename a network player in its own app, such as a WiiM or a Marantz, Odeion now shows the new name within five minutes, with nothing to restart. Before, Symphonia could keep the old name, even after restarting.</li>
-        </ul>
-        <p><b>Also new in 1.1.1:</b></p>
-        <ul>
-          <li><b>Moved albums find their artwork.</b> When you move or rename an album's folder, or its artist's folder, Symphonia now looks for its cover and its artist's photo or logo in the new place. Before, it kept looking in the old folder, so a moved album could lose its cover and its artist their photo. Albums moved before this update are put right the first time Symphonia scans after updating, with nothing for you to do.</li>
-        </ul>
-        <p><b>Also new in 1.1:</b></p>
-        <ul>
-          <li><b>Artist logos and photos.</b> Put a <code>logo.png</code> and an <code>artist.jpg</code> (or <code>folder.jpg</code>) in an artist's folder, the one that holds their album folders. Symphonia picks them up by itself, and Odeion shows the logo in its Artists list and the photo, with the logo over it, at the top of the artist's page. Other UPnP apps that show artist pictures get the logo, or the photo when there's no logo. Transparent logos keep their see-through background.</li>
-          <li><b>Find them with The Splitter.</b> The Splitter's Tools &gt; Find Artist Logos… looks up logos and photos for every artist in your library on fanart.tv and saves the ones you choose in the right folders.</li>
-          <li><b>Which folder is the artist's.</b> Symphonia uses the folder above an artist's albums when it's named for the artist, or when every album in it is theirs, so a shared or genre folder isn't mistaken for one artist's.</li>
+          <li><b>A setup assistant on first launch.</b> The first time you open Symphonia, it walks you through setting up your server a step at a time: choosing your music folder (and showing what it found), naming the server, updates and starting at login, the port and network, and allowing Symphonia on your local network so players can find it. The server starts when you finish. If you already use Symphonia, nothing changes.</li>
+          <li><b>Clearer network choices.</b> The Network menu in Settings now names each connection with its type and address, such as “Ethernet (en0) — 192.168.1.20”, instead of only “en0”.</li>
+          <li><b>Albums no longer go missing from Album Artists.</b> If Symphonia quit while it was checking your library, for example to install an update, some albums could be left out of Album Artists in HEOS and Odeion until their files changed. Symphonia now finds and completes these albums the next time it checks your library.</li>
         </ul>
       ]]></description>
-      <enclosure url="https://github.com/snichol67/symphonia-updates/releases/download/v1.1.4-30/Symphonia.dmg"
+      <enclosure url="https://github.com/snichol67/symphonia-updates/releases/download/v1.2.0-31/Symphonia.dmg"
                  type="application/octet-stream"
-                 sparkle:edSignature="mRvkYRAP3N2O3g8zsKWEfJPb3SCCWBnbF3td88jGwhvVOHEhd8lP8wNtlOlJ622xpae6fLFIdxA6YtSuwNDiAA==" length="15517387" />
+                 sparkle:edSignature="HfTpOrEdotlngTybvkURvh5luW+1vFfuN6SbSTtwpOcKfauKH/R+wQ99FBvJZWkGsyXwxKFrhfsOiF2+hx8cCw==" length="15739385" />
     </item>
   </channel>
 </rss>
