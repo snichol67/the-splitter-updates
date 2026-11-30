@@ -3,35 +3,26 @@
   <channel>
     <title>The Splitter</title>
     <item>
-      <title>0.8.2</title>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <title>1.0.0</title>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 09 Nov 2026 17:37:33 -0500</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:16:27 -0500</pubDate>
       <description><![CDATA[
+        <p><b>The Splitter is out of beta.</b> Thank you to everyone who tested it and reported problems along the way.</p>
         <ul>
-          <li><b>An Album Artist field</b> on the main screen and in Edit Metadata…. Media servers such as Symphonia list an album under every name in its album artist (an album by "Nine Inch Nails, Boys Noize" appears under both) and look for the artist's photo in the album artist's folder, so the two can now differ: a classical album filed under its composer, or a collaboration filed under one band. On the main screen it's optional: left empty, the Artist is used, as before; filled in, it's written to every track and names the artist folder. In the editor, changing the Artist still changes the Album Artist on files where the two were the same.</li>
-          <li>Find Artist Logos finds artists with accented names, such as Björk. Online searches for an accented name, whether for an artist or an album, no longer come back empty.</li>
+          <li><b>Out of beta.</b> This version doesn't stop working after a last day of use. The Beta Info tab in Settings is now Build Info: it shows the version, the day it was released and the bundled ffmpeg's version, with a Check for Updates button.</li>
+          <li><b>Faster tag saving for FLAC files.</b> Saving tags in Edit Metadata… is much faster for FLAC files, especially on a network share. When the new tags fit in the space the old ones used, The Splitter now rewrites only the tags at the start of the file instead of copying the whole file, so a save that took ten seconds or more per file now takes a fraction of a second. Files whose tags don't fit are copied as before, with extra room left so the next edit fits.</li>
+          <li><b>Disc totals in Edit Metadata….</b> Disc Number has an "of" box beside it, as on the main screen, so you can tag a selection of tracks as disc 1 of 3. The total is written the way each file already keeps it, and the Disc Number column shows it as "1 of 3".</li>
+          <li>The About window's copyright notice now says "© 2026 Scott Nichol", the person who makes The Splitter, in place of "Trendy West End", the name of the website it comes from.</li>
         </ul>
-        <p><b>Also new in 0.8.1:</b></p>
-        <ul>
-          <li><b>A logo and a photo.</b> Find Artist Logos can save a logo and a photo for the same artist: pick one of each, and a new column beside the artist's name shows what will be saved. Artists that already have a photo are offered photos again too, so you can switch between Logo and Photo for them.</li>
-          <li>Find Artist Logos no longer fails to replace or remove an image on a drive without a Trash, such as a network share. The old file is deleted instead, as Finder does.</li>
-        </ul>
-        <p><b>Also new in 0.8:</b></p>
-        <ul>
-          <li><b>Find Artist Logos.</b> Tools ▸ Find Artist Logos… (⇧⌘F) looks through your music library for artist folders without a logo, finds each artist's logos and photos on fanart.tv, and lets you pick a logo, a photo, or one of each. Logos are saved as logo.png and photos as artist.jpg in the artist's folder, the one that holds their album folders. Symphonia shows them for each artist: Odeion puts the logo in its Artists list and the photo on the artist's page. Needs a Look lists the artists still to do; All lists every artist, and Find Another replaces an image you already have (the old file goes to the Trash, or is deleted on a drive without one). Add your own free fanart.tv personal key in Settings ▸ Metadata for faster access to newly added images.</li>
-          <li><b>Use the artwork already in the album folder.</b> When you rip the second disc of a set into the same folder, The Splitter finds the first disc's cover.jpg and offers to use it, with a full-size preview. Artwork used this way is kept as it is. If you encode over existing artwork anyway, you can now keep it, not only replace it or cancel.</li>
-          <li><b>A Composer field</b> on the main screen and in Edit Metadata…. On the main screen it's written to every track; in the editor it changes or clears the composer of the selected files.</li>
-          <li>Search for Artwork… no longer sometimes lists the same image twice when two releases share it.</li>
-        </ul>
-        <p>Artist logos and photos come from fanart.tv, where its community adds them. This beta works through <b>December 31, 2026</b>. Requires Apple Silicon and macOS 26.5 or later.</p>
+        <p>Artist logos and photos come from fanart.tv, where its community adds them. Requires Apple Silicon and macOS 26.5 or later.</p>
       ]]></description>
       <enclosure
-          url="https://github.com/snichol67/the-splitter-updates/releases/download/v0.8.2-14/The-Splitter.dmg"
-          length="13975017"
+          url="https://github.com/snichol67/the-splitter-updates/releases/download/v1.0.0-15/The-Splitter.dmg"
+          length="13977354"
           type="application/octet-stream"
-          sparkle:edSignature="MclXsyFuAP+zIBGANNyt79XR6mKmALZUbiEExgScznuqm5vbkDos92hSk4W5g0zuAUBL1THVLjpq1YYi3E1GBQ==" />
+          sparkle:edSignature="DW/RIO99X6OCO19rQIo41OkB85VHS4QkkDIJaWHBE4jdchdGsNWH5Z0zuRdkFf5yYn4bXcwU2przpHzt9zPoCg==" />
     </item>
   </channel>
 </rss>
