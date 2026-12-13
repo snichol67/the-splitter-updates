@@ -3,26 +3,32 @@
   <channel>
     <title>The Splitter</title>
     <item>
-      <title>1.0.0</title>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>1.2.0</title>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-      <pubDate>Sun, 29 Nov 2026 19:16:27 -0500</pubDate>
+      <pubDate>Sat, 12 Dec 2026 21:25:46 -0500</pubDate>
       <description><![CDATA[
-        <p><b>The Splitter is out of beta.</b> Thank you to everyone who tested it and reported problems along the way.</p>
         <ul>
-          <li><b>Out of beta.</b> This version doesn't stop working after a last day of use. The Beta Info tab in Settings is now Build Info: it shows the version, the day it was released and the bundled ffmpeg's version, with a Check for Updates button.</li>
-          <li><b>Faster tag saving for FLAC files.</b> Saving tags in Edit Metadata… is much faster for FLAC files, especially on a network share. When the new tags fit in the space the old ones used, The Splitter now rewrites only the tags at the start of the file instead of copying the whole file, so a save that took ten seconds or more per file now takes a fraction of a second. Files whose tags don't fit are copied as before, with extra room left so the next edit fits.</li>
-          <li><b>Disc totals in Edit Metadata….</b> Disc Number has an "of" box beside it, as on the main screen, so you can tag a selection of tracks as disc 1 of 3. The total is written the way each file already keeps it, and the Disc Number column shows it as "1 of 3".</li>
-          <li>The About window's copyright notice now says "© 2026 Scott Nichol", the person who makes The Splitter, in place of "Trendy West End", the name of the website it comes from.</li>
+          <li>Find Lyrics... Look up song lyrics on LRCLIB, a free lyrics database, from Edit Metadata... (beside Look Up) or from the Find Lyrics... button after ripping a CD or encoding Blu-ray Audio chapters from an .mkv file. Each track shows what was found, with the lyrics to read, and you check the ones to use; nothing is written until you save. After ripping or encoding, Find Lyrics opens in a window of its own and Save Lyrics writes them straight away. Lyrics are written to FLAC files only.</li>
+          <li>Synced lyrics, timed to follow along, are used when a track is the same length as one of LRCLIB's recordings of the song, as a CD rip usually is; when there are several, the closest is used. A live performance gets plain lyrics, since the times wouldn't line up. Synced lyrics are saved in the file and as a .lrc file beside it, for players that read only those.</li>
+          <li>Play a track in Find Lyrics... to check its lyrics before you use them. Synced lyrics follow the song as it plays, the current line highlighted, and clicking a line plays from there. When LRCLIB has several timed versions, switch between them while it plays to hear which one keeps time. If the lyrics run a little ahead of the singing or behind it, Earlier and Later move every line a quarter second at a time, and the moved times are what's saved. Play from Start replays the track from the beginning.</li>
+          <li>Vinyl rips and other recordings whose length doesn't match LRCLIB's get plain lyrics at first, but Use Synced Lyrics switches to the timed version, to line up while the track plays.</li>
+          <li>A new Lyrics column in Edit Metadata... shows which tracks have lyrics and whether they're synced, and Remove Lyrics (in Find Lyrics...'s menu) takes them off the selected tracks. Before you save, hover over a changed lyrics cell to see exactly what will be written: which tags, and which .lrc file is written or deleted. The line beside Save counts the .lrc files too, and so does the message when saving is done.</li>
+          <li>Settings &gt; Metadata &gt; Lyrics: "Find lyrics after encoding" opens Find Lyrics as soon as a CD rip or an .mkv's chapters finish encoding. It's off unless you turn it on.</li>
+          <li>Renaming files in Edit Metadata... now renames each track's .lrc lyrics file along with it, and no longer warns about it as a file that might go stale. A cue sheet, a playlist or a .lrc that doesn't belong to one track still asks first.</li>
+          <li>Connect to Discogs (Settings &gt; Metadata). Discogs now answers only signed-in apps, so release searches on Discogs need a free Discogs account, connected once: you sign in on discogs.com, and The Splitter keeps only an access token in your keychain, never your password. Until then, searches use MusicBrainz and say how to connect Discogs.</li>
+          <li>Loading a CD that MusicBrainz doesn't recognise by its disc ID, or can't check because MusicBrainz is busy, now searches MusicBrainz and Discogs for the album name the disc carries, so there are still releases to choose from. The status line says when they're search matches rather than exact ones.</li>
+          <li>When MusicBrainz says it's busy, The Splitter waits a few seconds and tries again, up to twice, before reporting it.</li>
+          <li>Settings has a new Artwork tab for artwork saving, artist logos and size limits, so the Metadata tab no longer runs off the bottom of the screen.</li>
         </ul>
-        <p>Artist logos and photos come from fanart.tv, where its community adds them. Requires Apple Silicon and macOS 26.5 or later.</p>
+        <p>Lyrics come from LRCLIB, where its community adds them. Artist logos and photos come from fanart.tv, where its community adds them. Requires Apple Silicon and macOS 26.5 or later.</p>
       ]]></description>
       <enclosure
-          url="https://github.com/snichol67/the-splitter-updates/releases/download/v1.0.0-15/The-Splitter.dmg"
-          length="13977354"
+          url="https://github.com/snichol67/the-splitter-updates/releases/download/v1.2.0-16/The-Splitter.dmg"
+          length="14183319"
           type="application/octet-stream"
-          sparkle:edSignature="DW/RIO99X6OCO19rQIo41OkB85VHS4QkkDIJaWHBE4jdchdGsNWH5Z0zuRdkFf5yYn4bXcwU2przpHzt9zPoCg==" />
+          sparkle:edSignature="87OlblBlWgGvpRCkGIbj+/k5m7EuGM+yp5rcnZNeB5Lkk8Nw7bowCAZg818E0E1t4z244JhBOX46x3CpNbMuAA==" />
     </item>
   </channel>
 </rss>
