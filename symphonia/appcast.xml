@@ -3,22 +3,21 @@
   <channel>
     <title>Symphonia</title>
     <item>
-      <title>1.2.0</title>
-      <sparkle:version>31</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <title>1.3.0</title>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <pubDate>Sat, 28 Nov 2026 21:26:07 -0500</pubDate>
+      <pubDate>Sun, 13 Dec 2026 23:49:38 -0500</pubDate>
       <description><![CDATA[
-        <p><b>Symphonia 1.2</b> walks new users through setting up their server, and fixes albums that could go missing from Album Artists.</p>
+        <p><b>Symphonia 1.3</b> reads the lyrics in your music and offers them to players that support lyrics.</p>
         <ul>
-          <li><b>A setup assistant on first launch.</b> The first time you open Symphonia, it walks you through setting up your server a step at a time: choosing your music folder (and showing what it found), naming the server, updates and starting at login, the port and network, and allowing Symphonia on your local network so players can find it. The server starts when you finish. If you already use Symphonia, nothing changes.</li>
-          <li><b>Clearer network choices.</b> The Network menu in Settings now names each connection with its type and address, such as “Ethernet (en0) — 192.168.1.20”, instead of only “en0”.</li>
-          <li><b>Albums no longer go missing from Album Artists.</b> If Symphonia quit while it was checking your library, for example to install an update, some albums could be left out of Album Artists in HEOS and Odeion until their files changed. Symphonia now finds and completes these albums the next time it checks your library.</li>
+          <li><b>Lyrics.</b> Symphonia now reads the lyrics in your music files, from their tags or from a .lrc file with the same name beside each song, and offers them to players that support lyrics, including timed lyrics that can follow along as a song plays. Lyrics you add or edit later are picked up within a few seconds.</li>
+          <li><b>One full scan after updating.</b> The first time Symphonia checks your library after this update, it reads every file once more to find their lyrics.</li>
         </ul>
       ]]></description>
-      <enclosure url="https://github.com/snichol67/symphonia-updates/releases/download/v1.2.0-31/Symphonia.dmg"
+      <enclosure url="https://github.com/snichol67/symphonia-updates/releases/download/v1.3.0-33/Symphonia.dmg"
                  type="application/octet-stream"
-                 sparkle:edSignature="HfTpOrEdotlngTybvkURvh5luW+1vFfuN6SbSTtwpOcKfauKH/R+wQ99FBvJZWkGsyXwxKFrhfsOiF2+hx8cCw==" length="15739385" />
+                 sparkle:edSignature="48lIvZoL6costeOGD3izS7r5KYklNP4ESl0kgoGIzJ8gkHgl8huEvoMFMDqVcM/59d881OHTe6Uvyts5KzHYDw==" length="15752289" />
     </item>
   </channel>
 </rss>
