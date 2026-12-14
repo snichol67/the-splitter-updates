@@ -3,21 +3,24 @@
   <channel>
     <title>Symphonia</title>
     <item>
-      <title>1.3.0</title>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <title>1.3.1</title>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <pubDate>Sun, 13 Dec 2026 23:49:38 -0500</pubDate>
+      <pubDate>Mon, 14 Dec 2026 16:56:23 -0500</pubDate>
       <description><![CDATA[
-        <p><b>Symphonia 1.3</b> reads the lyrics in your music and offers them to players that support lyrics.</p>
+        <p><b>Symphonia 1.3.1</b> keeps the playing position on network players in step with the music.</p>
         <ul>
-          <li><b>Lyrics.</b> Symphonia now reads the lyrics in your music files, from their tags or from a .lrc file with the same name beside each song, and offers them to players that support lyrics, including timed lyrics that can follow along as a song plays. Lyrics you add or edit later are picked up within a few seconds.</li>
-          <li><b>One full scan after updating.</b> The first time Symphonia checks your library after this update, it reads every file once more to find their lyrics.</li>
+          <li><b>More accurate playing position on network players.</b> When Symphonia plays to a network player, the position it gives apps now follows the player to within a fraction of a second. Before, it could run up to two seconds ahead, so a progress bar or timed lyrics could lead the music.</li>
+        </ul>
+        <p><b>Also new in 1.3:</b></p>
+        <ul>
+          <li><b>Lyrics.</b> Symphonia reads the lyrics in your music files, from their tags or from a .lrc file with the same name beside each song, and offers them to players that support lyrics, including timed lyrics that can follow along as a song plays. Lyrics you add or edit later are picked up within a few seconds.</li>
         </ul>
       ]]></description>
-      <enclosure url="https://github.com/snichol67/symphonia-updates/releases/download/v1.3.0-33/Symphonia.dmg"
+      <enclosure url="https://github.com/snichol67/symphonia-updates/releases/download/v1.3.1-35/Symphonia.dmg"
                  type="application/octet-stream"
-                 sparkle:edSignature="48lIvZoL6costeOGD3izS7r5KYklNP4ESl0kgoGIzJ8gkHgl8huEvoMFMDqVcM/59d881OHTe6Uvyts5KzHYDw==" length="15752289" />
+                 sparkle:edSignature="ET4TOKvHkkEl2I5vmiJWNHYQ8IYVdyADqzXtMml98Osz0JWioYMbtsgeH1FP3LueGwIcdfEYWI4X/BYz/Z3+Aw==" length="15751281" />
     </item>
   </channel>
 </rss>
