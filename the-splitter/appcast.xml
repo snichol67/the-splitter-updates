@@ -3,24 +3,30 @@
   <channel>
     <title>The Splitter</title>
     <item>
-      <title>1.2.1</title>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>1.2.6</title>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 14 Dec 2026 17:25:03 -0500</pubDate>
+      <pubDate>Fri, 18 Dec 2026 14:40:13 -0500</pubDate>
       <description><![CDATA[
         <ul>
-          <li>Fix synced lyrics a line at a time. Turn on Edit Lines in Find Lyrics..., or choose Edit Lyrics... (in Find Lyrics...'s menu in Edit Metadata...) for tracks that already have synced lyrics. Each line shows its time, and while the track is paused its disclosure triangle opens the line's tools: start it a tenth of a second sooner or later, end it sooner or later, play just that line with two seconds either side, add a line of words or a musical break after it, change its words, or take it out. Beside Earlier and Later, two more buttons add a line or a break before the first line. Earlier and Later still move every line on top of your fixes. Undo takes back one change at a time, Earlier and Later included, and Revert puts the lyrics back as they came. Cancel asks before throwing your fixes away.</li>
-          <li>Fixed: a rip using the artwork already in the album folder could end with "Couldn't Save Artwork Files" if that folder's cover.jpg was moved or deleted before the rip finished. Artwork you choose is now kept as The Splitter's own copy, and each rip works from a copy made when it starts, so changing the artwork or moving its file mid-rip can't take it away. If the image can't be read when you start, The Splitter says so before ripping, not afterwards.</li>
-          <li>Also new in 1.2: Find Lyrics... looks up lyrics on LRCLIB from Edit Metadata... or after ripping or encoding, with synced lyrics that follow the song as it plays and Earlier and Later to line them up. A Lyrics column in Edit Metadata... shows which tracks have them. Connect to Discogs in Settings &gt; Metadata for Discogs release searches, and a CD MusicBrainz doesn't recognise is now looked up by its album name.</li>
+          <li>Sync Lines... times plain lyrics by hand. Play the track and press Return as each line starts, or B where a musical break begins; Delete takes back the last mark and plays from just before it. Once the last line is marked the lyrics are synced, ready to fine-tune line by line. It's in Find Lyrics... for tracks LRCLIB has only plain lyrics for, and in Edit Lyrics..., which now opens tracks with plain lyrics too.</li>
+          <li>Share to LRCLIB..., in the Find Lyrics... menu, sends the selected track's saved synced lyrics to LRCLIB, so other players looking the song up find them too. It shows exactly what will be sent first, says what LRCLIB already has, and won't send lyrics it already holds. Nothing about you is sent with them. Each share, and whether it worked, is added to the album's log, or to a new log when the album has none.</li>
+          <li>Lyrics timed or changed in The Splitter are marked as such in the file, with an [re:The Splitter] line at the top of the synced lyrics.</li>
+          <li>In Edit Lines, hold down a line's Earlier, Later, Shorter or Longer button to keep going: a tenth of a second at a time at first, then faster the longer you hold, so moving a break across a long intro takes seconds rather than dozens of clicks. One Undo takes back the whole hold.</li>
+          <li>Playing a track in Find Lyrics... or Edit Lyrics... no longer freezes the window or goes silent when a network share drops out: the track plays from a copy on this Mac. If a track still won't play, it's opened again, and a message says so if that fails too.</li>
+          <li>Fixed: saving the same song a second time, in an album on a network share, could fail with "was changed by something else since it was loaded".</li>
+          <li>Fixed: Edit Lyrics... could stay greyed out after a save until the folder was opened again, even for tracks with synced lyrics.</li>
+          <li>Also new in 1.2: Find Lyrics... looks up lyrics on LRCLIB from Edit Metadata... or after ripping or encoding, with synced lyrics that follow the song as it plays and Earlier and Later to line them up. A Lyrics column in Edit Metadata... shows which tracks have them. Connect to Discogs in Settings &gt; Metadata for Discogs release searches, and a CD MusicBrainz doesn't recognise is now looked up by its album name. (1.2.0)</li>
+          <li>Also new in 1.2: Fix synced lyrics a line at a time with Edit Lines in Find Lyrics... or Edit Lyrics...: move a line's start or end, play just that line, add a line or a musical break, change its words or take it out, with Undo and Revert. A rip can no longer lose its artwork if the album folder's cover.jpg is moved or deleted mid-rip. (1.2.1)</li>
         </ul>
         <p>Lyrics come from LRCLIB, where its community adds them. Artist logos and photos come from fanart.tv, where its community adds them. Requires Apple Silicon and macOS 26.5 or later.</p>
       ]]></description>
       <enclosure
-          url="https://github.com/snichol67/the-splitter-updates/releases/download/v1.2.1-17/The-Splitter.dmg"
-          length="14244095"
+          url="https://github.com/snichol67/the-splitter-updates/releases/download/v1.2.6-18/The-Splitter.dmg"
+          length="14336758"
           type="application/octet-stream"
-          sparkle:edSignature="JUbep143WbfPmQOg1/RIKG/fPh+J8mS2RhfdVme5ZQmHGkl2SjnimcUTqFwjqPwDYZsu2eamkk3eW4JH5v0wBA==" />
+          sparkle:edSignature="kISz6rXFoNvPUWPWOkBI2jgQWKD9B16ghuzusAmbY1vJL6qDt29HSMu9F5vx1Uu2GdmwT8OwXv+CaNtV8a1wCw==" />
     </item>
   </channel>
 </rss>
