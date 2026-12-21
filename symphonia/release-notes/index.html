@@ -1,0 +1,267 @@
+<!doctype html>
+<!--
+  Built by scripts/build-release-notes.py from MusicBox/App/Notes/ReleaseNotes.
+  Don't edit by hand: change the notes there and run the script again.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Symphonia Release Notes</title>
+  <meta name="description" content="What's new in each version of Symphonia.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --link: #0066cc;
+      --rule: #d2d2d7;
+      --chip: #f5f5f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1d1d1f;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --link: #4da3ff;
+        --rule: #424245;
+        --chip: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    main { max-width: 46rem; margin: 0 auto; padding: 3rem 20px 4rem; }
+    header { margin-bottom: 2rem; }
+    h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 0.4rem; letter-spacing: -0.01em; }
+    .requires, .meta { color: var(--muted); margin: 0; }
+    .links { margin: 0.75rem 0 0; }
+    .links a + a { margin-left: 1.25rem; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.5rem 0 0; }
+    nav a {
+      font-size: 0.85rem; padding: 0.15rem 0.6rem; border-radius: 999px;
+      background: var(--chip); color: var(--text);
+    }
+    nav a:hover { text-decoration: none; color: var(--link); }
+    .release { border-top: 1px solid var(--rule); padding: 1.75rem 0 0.5rem; scroll-margin-top: 1rem; }
+    .release h3 { font-size: 1.4rem; margin: 0; }
+    .release h3 a { color: var(--text); }
+    .release .meta { font-size: 0.95rem; margin-top: 0.15rem; }
+    .notes p { margin: 0.9rem 0 0.5rem; }
+    .notes ul { margin: 0.75rem 0 0; padding-left: 1.25rem; }
+    .notes li { margin: 0 0 0.7rem; }
+    .notes code { font: 0.9em ui-monospace, Menlo, monospace; }
+    h2.group {
+      font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); margin: 3rem 0 0; padding-bottom: 0.5rem;
+    }
+    footer { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1.25rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Symphonia Release Notes</h1>
+      <p class="requires">Requires Apple Silicon and macOS 26 or later.</p>
+      <p class="links"><a href="https://trendywestend.com/symphonia/">About Symphonia</a><a href="../download/">Download the latest version</a></p>
+      <nav aria-label="Versions"><a href="#1.3.1">1.3.1</a> <a href="#1.3.0">1.3.0</a> <a href="#1.2.0">1.2.0</a> <a href="#1.1.4">1.1.4</a> <a href="#1.1.3">1.1.3</a> <a href="#1.1.2">1.1.2</a> <a href="#1.1.1">1.1.1</a> <a href="#1.1.0">1.1.0</a> <a href="#1.0.5">1.0.5</a> <a href="#1.0.4">1.0.4</a> <a href="#1.0.3">1.0.3</a> <a href="#1.0.2">1.0.2</a> <a href="#1.0.1">1.0.1</a> <a href="#1.0">1.0</a> <a href="#0.6.2">0.6.2</a> <a href="#0.6.1">0.6.1</a> <a href="#0.6.0">0.6.0</a></nav>
+    </header>
+    <section class="release" id="1.3.1">
+      <h3><a href="#1.3.1">Version 1.3.1</a></h3>
+      <p class="meta"><time datetime="2026-12-14">December 14, 2026</time> · build 35</p>
+      <div class="notes">
+        <p><b>Symphonia 1.3.1</b> keeps the playing position on network players in step with the music.</p>
+        <ul>
+        <li><b>More accurate playing position on network players.</b> When Symphonia plays to a network player, the position it gives apps now follows the player to within a fraction of a second. Before, it could run up to two seconds ahead, so a progress bar or timed lyrics could lead the music.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.3.0">
+      <h3><a href="#1.3.0">Version 1.3.0</a></h3>
+      <p class="meta"><time datetime="2026-12-14">December 14, 2026</time> · build 33</p>
+      <div class="notes">
+        <p><b>Symphonia 1.3</b> reads the lyrics in your music and offers them to players that support lyrics.</p>
+        <ul>
+        <li><b>Lyrics.</b> Symphonia now reads the lyrics in your music files, from their tags or from a .lrc file with the same name beside each song, and offers them to players that support lyrics, including timed lyrics that can follow along as a song plays. Lyrics you add or edit later are picked up within a few seconds.</li>
+        <li><b>One full scan after updating.</b> The first time Symphonia checks your library after this update, it reads every file once more to find their lyrics.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.2.0">
+      <h3><a href="#1.2.0">Version 1.2.0</a></h3>
+      <p class="meta"><time datetime="2026-11-28">November 28, 2026</time> · build 31</p>
+      <div class="notes">
+        <p><b>Symphonia 1.2</b> walks new users through setting up their server, and fixes albums that could go missing from Album Artists.</p>
+        <ul>
+        <li><b>A setup assistant on first launch.</b> The first time you open Symphonia, it walks you through setting up your server a step at a time: choosing your music folder (and showing what it found), naming the server, updates and starting at login, the port and network, and allowing Symphonia on your local network so players can find it. The server starts when you finish. If you already use Symphonia, nothing changes.</li>
+        <li><b>Clearer network choices.</b> The Network menu in Settings now names each connection with its type and address, such as “Ethernet (en0) — 192.168.1.20”, instead of only “en0”.</li>
+        <li><b>Albums no longer go missing from Album Artists.</b> If Symphonia quit while it was checking your library, for example to install an update, some albums could be left out of Album Artists in HEOS and Odeion until their files changed. Symphonia now finds and completes these albums the next time it checks your library.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.1.4">
+      <h3><a href="#1.1.4">Version 1.1.4</a></h3>
+      <p class="meta"><time datetime="2026-11-22">November 22, 2026</time> · build 30</p>
+      <div class="notes">
+        <p><b>Symphonia 1.1.4</b> updates the copyright notice. Nothing else changes.</p>
+        <ul>
+        <li><b>Copyright notice.</b> The About window and the Read Me now say “© 2026 Scott Nichol”, the person who makes Symphonia, in place of “Trendy West End”, the name of the website it comes from.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.1.3">
+      <h3><a href="#1.1.3">Version 1.1.3</a></h3>
+      <p class="meta"><time datetime="2026-11-15">November 15, 2026</time> · build 29</p>
+      <div class="notes">
+        <p><b>Symphonia 1.1.3</b> brings Odeion's Set List to your network players, and keeps them playing when they get a new address or wake from standby.</p>
+        <ul>
+        <li><b>Odeion's Set List on network players.</b> Symphonia now keeps Odeion's Up Next and Continuous Play for each network player, so a version of Odeion that supports it can add, reorder and remove tracks while music plays there, and every iPhone, iPad, Mac and Apple TV shows the same list. Moving the music to another player takes the whole list with it.</li>
+        <li><b>Streaming hardware waking from standby starts from the beginning.</b> Some gear will respond to play requests even when powered off or in a standby state. Some network streamers such as a Marantz will power up when asked to play. Symphonia now waits for the amp to start for up to two minutes and starts playback when the amp is ready. Players like our Odeion Music app will show that it's waking. Symphonia keeps the amp muted while the startup sequence completes, then starts the track from the beginning unmuted letting you hear the first song uninterrupted. This fixes an issue where Symphonia could give up too soon and leave the album paused a few seconds in, or the opening went unheard.</li>
+        <li><b>Players that get a new IP address keep working.</b> When your router gives a network player, such as a WiiM, a new address, Symphonia now sends it commands at the new address. If a player has just woken from sleep at a new address, Symphonia looks for it straight away and sends the command there. This fixes an issue where playing to a device whose IP address changed could cause playback requests to time out until Symphonia was restarted.</li>
+        <li><b>Music carries on where it was.</b> Moving music to another network player, or starting a track partway in, now continues from the same place. Before, players that take a moment to start a track, such as a WiiM or a Marantz, could ignore the jump and play the track from the beginning.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.1.2">
+      <h3><a href="#1.1.2">Version 1.1.2</a></h3>
+      <p class="meta"><time datetime="2026-11-13">November 13, 2026</time> · build 21</p>
+      <div class="notes">
+        <p><b>Symphonia 1.1.2</b> picks up new names for your network players.</p>
+        <ul>
+        <li><b>Renamed players show their new name.</b> When you rename a network player in its own app, such as a WiiM or a Marantz, Odeion now shows the new name within five minutes, with nothing to restart. Before, Symphonia could keep the old name, even after restarting.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.1.1">
+      <h3><a href="#1.1.1">Version 1.1.1</a></h3>
+      <p class="meta"><time datetime="2026-11-09">November 9, 2026</time> · build 19</p>
+      <div class="notes">
+        <p><b>Symphonia 1.1.1</b> keeps album covers and artist images when you move or rename folders.</p>
+        <ul>
+        <li><b>Moved albums find their artwork.</b> When you move or rename an album's folder, or its artist's folder, Symphonia now looks for its cover and its artist's photo or logo in the new place. Before, it kept looking in the old folder, so a moved album could lose its cover and its artist their photo. Albums moved before this update are put right the first time Symphonia scans after updating, with nothing for you to do.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.1.0">
+      <h3><a href="#1.1.0">Version 1.1.0</a></h3>
+      <p class="meta"><time datetime="2026-11-08">November 8, 2026</time> · build 17</p>
+      <div class="notes">
+        <p><b>Symphonia 1.1</b> shows a logo and a photo for each artist, from images you keep in the artist's folder.</p>
+        <ul>
+        <li><b>Artist logos and photos.</b> Put a <code>logo.png</code> and an <code>artist.jpg</code> (or <code>folder.jpg</code>) in an artist's folder, the one that holds their album folders. Symphonia picks them up by itself, and Odeion shows the logo in its Artists list and the photo, with the logo over it, at the top of the artist's page. Other UPnP apps that show artist pictures get the logo, or the photo when there's no logo. Transparent logos keep their see-through background.</li>
+        <li><b>Find them with The Splitter.</b> The Splitter's Tools &gt; Find Artist Logos… looks up logos and photos for every artist in your library on fanart.tv and saves the ones you choose in the right folders.</li>
+        <li><b>Which folder is the artist's.</b> Symphonia uses the folder above an artist's albums when it's named for the artist, or when every album in it is theirs, so a shared or genre folder isn't mistaken for one artist's.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.0.5">
+      <h3><a href="#1.0.5">Version 1.0.5</a></h3>
+      <p class="meta"><time datetime="2026-11-04">November 4, 2026</time> · build 16</p>
+      <div class="notes">
+        <p><b>Symphonia 1.0.5</b> fixes Recently Added and keeps volume in step when another app takes over a player.</p>
+        <ul>
+        <li><b>Recently Added shows when albums really arrived.</b> Symphonia used to count every album as added on the day it first scanned your library, so Recently Added mixed in albums from months ago. After this update, albums from that first scan are dated by when their files were added to your music folder, and albums added since keep their dates. This happens once, when Symphonia first opens after the update.</li>
+        <li><b>Volume stays in step after another source takes over.</b> When another app or source took over a player, Symphonia stopped following its volume, so Odeion could show an old level and jump when you pressed + or −. Symphonia now keeps checking the volume while an app is connected.</li>
+        <li><b>More detail in the activity log.</b> Failed player status checks, recovery, and player commands that fail are now logged as errors, so it's easier to see what happened when a player stops answering.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.0.4">
+      <h3><a href="#1.0.4">Version 1.0.4</a></h3>
+      <p class="meta"><time datetime="2026-10-31">October 31, 2026</time> · build 15</p>
+      <div class="notes">
+        <p><b>Symphonia 1.0.4</b> records network reconnects in the activity log.</p>
+        <ul>
+        <li><b>Reconnects are logged.</b> When players stop hearing from Symphonia and it reconnects, the activity log now says so, and it notes when players can find the server again. This makes it easier to see what happened if a player loses track of Symphonia.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.0.3">
+      <h3><a href="#1.0.3">Version 1.0.3</a></h3>
+      <p class="meta"><time datetime="2026-10-31">October 31, 2026</time> · build 14</p>
+      <div class="notes">
+        <p><b>Symphonia 1.0.3</b> keeps the server running when an update briefly blocks its network access.</p>
+        <ul>
+        <li><b>No more "Write host unreachable".</b> Right after an update, macOS can block Symphonia from announcing itself on the network for a short time. Before, that stopped the whole server, including the status page, until you chose Try Again. Now Symphonia keeps serving music and tries again 30 seconds later.</li>
+        <li><b>Reconnects sooner.</b> If players can't find Symphonia, it reconnects after 2 minutes instead of 10, then keeps trying every 5 minutes. The status page shows a warning until it succeeds.</li>
+        <li><b>Simpler advice.</b> If the warning is still there after 10 minutes, quit and reopen Symphonia. Turning Symphonia off and on again in System Settings › Privacy &amp; Security › Local Network is only needed if that doesn't help.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.0.2">
+      <h3><a href="#1.0.2">Version 1.0.2</a></h3>
+      <p class="meta"><time datetime="2026-10-31">October 31, 2026</time> · build 13</p>
+      <div class="notes">
+        <p><b>Symphonia 1.0.2</b> recovers more easily when macOS blocks its network access.</p>
+        <ul>
+        <li><b>Tries again on its own.</b> If Symphonia hears nothing from any other device on your network for 10 minutes, it now reconnects to the network by itself, and keeps trying every 5 minutes until players can find it again.</li>
+        <li><b>If you see the warning,</b> open System Settings › Privacy &amp; Security › Local Network on the Mac running Symphonia and turn Symphonia off and on again. After turning it off and on again, Symphonia may reconnect without a restart; if the warning is still there after 5 minutes, quit and reopen Symphonia.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.0.1">
+      <h3><a href="#1.0.1">Version 1.0.1</a></h3>
+      <p class="meta"><time datetime="2026-10-30">October 30, 2026</time> · build 12</p>
+      <div class="notes">
+        <p><b>Symphonia 1.0.1</b> warns you when players may not be able to find it.</p>
+        <ul>
+        <li><b>New warning on the status page.</b> After an install or update, macOS can sometimes block Symphonia's access to your network, even when System Settings shows it as allowed. Your music players then can't find Symphonia, though the status page still opens. If Symphonia hears nothing from any other device on your network for 10 minutes, the status page now says so and explains how to fix it.</li>
+        <li><b>The fix, if you see it:</b> on the Mac running Symphonia, open System Settings › Privacy &amp; Security › Local Network, turn Symphonia off and on again, then quit and reopen Symphonia.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.0">
+      <h3><a href="#1.0">Version 1.0</a></h3>
+      <p class="meta"><time datetime="2026-10-30">October 30, 2026</time> · build 11</p>
+      <div class="notes">
+        <p><b>Symphonia 1.0</b> is the first public release: a music server that shares the music on your Mac with network audio players and apps.</p>
+        <ul>
+        <li><b>Works with HEOS and other UPnP/DLNA players.</b> Symphonia announces itself on your network, so players and control apps find it on their own.</li>
+        <li><b>Plays your files exactly as they are.</b> FLAC, ALAC, AAC, WAV, AIFF, MP3 and DSD are sent unchanged, with no converting or resampling, and albums play gaplessly on players that support it. Your player's own limits on sample rate, bit depth and DSD still apply.</li>
+        <li><b>Browse your way.</b> By album artist, artist, album, genre, composer, recently added or folder, with album art from your files or the cover image in each album's folder. Players that support search can search by track, artist and album.</li>
+        <li><b>Keeps up with your library.</b> New and changed music appears on its own, including on external and network drives.</li>
+        <li><b>Built for a Mac nobody's sitting at.</b> Symphonia runs in the menu bar and can start at login. A status page, open in any browser on your network, shows what it's doing and what's playing.</li>
+        <li><b>Updates itself.</b> It checks for new versions every few hours. Turn on automatic updates to have them installed when no music is playing.</li>
+        </ul>
+        <p>Symphonia is free and serves audio only.</p>
+      </div>
+    </section>
+    <h2 class="group">Earlier betas</h2>
+    <section class="release" id="0.6.2">
+      <h3><a href="#0.6.2">Version 0.6.2</a></h3>
+      <p class="meta"><time datetime="2026-10-30">October 30, 2026</time> · build 10</p>
+      <div class="notes">
+        <ul>
+        <li>A test of Symphonia's automatic updates: no other changes from 0.6.1.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.6.1">
+      <h3><a href="#0.6.1">Version 0.6.1</a></h3>
+      <p class="meta"><time datetime="2026-10-30">October 30, 2026</time> · build 9</p>
+      <div class="notes">
+        <ul>
+        <li>A test of Symphonia's updates: no other changes from 0.6.0.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.6.0">
+      <h3><a href="#0.6.0">Version 0.6.0</a></h3>
+      <p class="meta"><time datetime="2026-10-30">October 30, 2026</time> · build 8</p>
+      <div class="notes">
+        <ul>
+        <li>Symphonia now updates itself. It checks for new versions every few hours and shows them in its menu and on its status page. Turn on automatic updates to have it install them when no music is playing.</li>
+        </ul>
+      </div>
+    </section>
+    <footer><a href="https://trendywestend.com/symphonia/">Back to Symphonia</a></footer>
+  </main>
+</body>
+</html>

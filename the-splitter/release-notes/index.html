@@ -1,0 +1,222 @@
+<!doctype html>
+<!--
+  Built by scripts/build-release-notes.py from AudioExcavator/Notes/ReleaseNotes.
+  Don't edit by hand: change the notes there and run the script again.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Splitter Release Notes</title>
+  <meta name="description" content="What's new in each version of The Splitter.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --link: #0066cc;
+      --rule: #d2d2d7;
+      --chip: #f5f5f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1d1d1f;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --link: #4da3ff;
+        --rule: #424245;
+        --chip: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    main { max-width: 46rem; margin: 0 auto; padding: 3rem 20px 4rem; }
+    header { margin-bottom: 2rem; }
+    h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 0.4rem; letter-spacing: -0.01em; }
+    .requires, .meta { color: var(--muted); margin: 0; }
+    .links { margin: 0.75rem 0 0; }
+    .links a + a { margin-left: 1.25rem; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.5rem 0 0; }
+    nav a {
+      font-size: 0.85rem; padding: 0.15rem 0.6rem; border-radius: 999px;
+      background: var(--chip); color: var(--text);
+    }
+    nav a:hover { text-decoration: none; color: var(--link); }
+    .release { border-top: 1px solid var(--rule); padding: 1.75rem 0 0.5rem; scroll-margin-top: 1rem; }
+    .release h3 { font-size: 1.4rem; margin: 0; }
+    .release h3 a { color: var(--text); }
+    .release .meta { font-size: 0.95rem; margin-top: 0.15rem; }
+    .notes p { margin: 0.9rem 0 0.5rem; }
+    .notes ul { margin: 0.75rem 0 0; padding-left: 1.25rem; }
+    .notes li { margin: 0 0 0.7rem; }
+    .notes code { font: 0.9em ui-monospace, Menlo, monospace; }
+    h2.group {
+      font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); margin: 3rem 0 0; padding-bottom: 0.5rem;
+    }
+    footer { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1.25rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>The Splitter Release Notes</h1>
+      <p class="requires">Requires Apple Silicon and macOS 26.5 or later.</p>
+      <p class="links"><a href="https://trendywestend.com/the-splitter/">About The Splitter</a><a href="../download/">Download the latest version</a></p>
+      <nav aria-label="Versions"><a href="#1.2.6">1.2.6</a> <a href="#1.2.1">1.2.1</a> <a href="#1.2.0">1.2.0</a> <a href="#1.0.0">1.0.0</a> <a href="#0.8.2">0.8.2</a> <a href="#0.8.1">0.8.1</a> <a href="#0.8.0">0.8.0</a> <a href="#0.7.8">0.7.8</a> <a href="#0.7.1">0.7.1</a> <a href="#0.7">0.7</a> <a href="#0.6">0.6</a></nav>
+    </header>
+    <section class="release" id="1.2.6">
+      <h3><a href="#1.2.6">Version 1.2.6</a></h3>
+      <p class="meta"><time datetime="2026-12-18">December 18, 2026</time> · build 18</p>
+      <div class="notes">
+        <ul>
+        <li>Sync Lines... times plain lyrics by hand. Play the track and press Return as each line starts, or B where a musical break begins; Delete takes back the last mark and plays from just before it. Once the last line is marked the lyrics are synced, ready to fine-tune line by line. It's in Find Lyrics... for tracks LRCLIB has only plain lyrics for, and in Edit Lyrics..., which now opens tracks with plain lyrics too.</li>
+        <li>Share to LRCLIB..., in the Find Lyrics... menu, sends the selected track's saved synced lyrics to LRCLIB, so other players looking the song up find them too. It shows exactly what will be sent first, says what LRCLIB already has, and won't send lyrics it already holds. Nothing about you is sent with them. Each share, and whether it worked, is added to the album's log, or to a new log when the album has none.</li>
+        <li>Lyrics timed or changed in The Splitter are marked as such in the file, with an [re:The Splitter] line at the top of the synced lyrics.</li>
+        <li>In Edit Lines, hold down a line's Earlier, Later, Shorter or Longer button to keep going: a tenth of a second at a time at first, then faster the longer you hold, so moving a break across a long intro takes seconds rather than dozens of clicks. One Undo takes back the whole hold.</li>
+        <li>Playing a track in Find Lyrics... or Edit Lyrics... no longer freezes the window or goes silent when a network share drops out: the track plays from a copy on this Mac. If a track still won't play, it's opened again, and a message says so if that fails too.</li>
+        <li>Fixed: saving the same song a second time, in an album on a network share, could fail with "was changed by something else since it was loaded".</li>
+        <li>Fixed: Edit Lyrics... could stay greyed out after a save until the folder was opened again, even for tracks with synced lyrics.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.2.1">
+      <h3><a href="#1.2.1">Version 1.2.1</a></h3>
+      <p class="meta"><time datetime="2026-12-14">December 14, 2026</time> · build 17</p>
+      <div class="notes">
+        <ul>
+        <li>Fix synced lyrics a line at a time. Turn on Edit Lines in Find Lyrics..., or choose Edit Lyrics... (in Find Lyrics...'s menu in Edit Metadata...) for tracks that already have synced lyrics. Each line shows its time, and while the track is paused its disclosure triangle opens the line's tools: start it a tenth of a second sooner or later, end it sooner or later, play just that line with two seconds either side, add a line of words or a musical break after it, change its words, or take it out. Beside Earlier and Later, two more buttons add a line or a break before the first line. Earlier and Later still move every line on top of your fixes. Undo takes back one change at a time, Earlier and Later included, and Revert puts the lyrics back as they came. Cancel asks before throwing your fixes away.</li>
+        <li>Fixed: a rip using the artwork already in the album folder could end with "Couldn't Save Artwork Files" if that folder's cover.jpg was moved or deleted before the rip finished. Artwork you choose is now kept as The Splitter's own copy, and each rip works from a copy made when it starts, so changing the artwork or moving its file mid-rip can't take it away. If the image can't be read when you start, The Splitter says so before ripping, not afterwards.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.2.0">
+      <h3><a href="#1.2.0">Version 1.2.0</a></h3>
+      <p class="meta"><time datetime="2026-12-12">December 12, 2026</time> · build 16</p>
+      <div class="notes">
+        <ul>
+        <li>Find Lyrics... Look up song lyrics on LRCLIB, a free lyrics database, from Edit Metadata... (beside Look Up) or from the Find Lyrics... button after ripping a CD or encoding Blu-ray Audio chapters from an .mkv file. Each track shows what was found, with the lyrics to read, and you check the ones to use; nothing is written until you save. After ripping or encoding, Find Lyrics opens in a window of its own and Save Lyrics writes them straight away. Lyrics are written to FLAC files only.</li>
+        <li>Synced lyrics, timed to follow along, are used when a track is the same length as one of LRCLIB's recordings of the song, as a CD rip usually is; when there are several, the closest is used. A live performance gets plain lyrics, since the times wouldn't line up. Synced lyrics are saved in the file and as a .lrc file beside it, for players that read only those.</li>
+        <li>Play a track in Find Lyrics... to check its lyrics before you use them. Synced lyrics follow the song as it plays, the current line highlighted, and clicking a line plays from there. When LRCLIB has several timed versions, switch between them while it plays to hear which one keeps time. If the lyrics run a little ahead of the singing or behind it, Earlier and Later move every line a quarter second at a time, and the moved times are what's saved. Play from Start replays the track from the beginning.</li>
+        <li>Vinyl rips and other recordings whose length doesn't match LRCLIB's get plain lyrics at first, but Use Synced Lyrics switches to the timed version, to line up while the track plays.</li>
+        <li>A new Lyrics column in Edit Metadata... shows which tracks have lyrics and whether they're synced, and Remove Lyrics (in Find Lyrics...'s menu) takes them off the selected tracks. Before you save, hover over a changed lyrics cell to see exactly what will be written: which tags, and which .lrc file is written or deleted. The line beside Save counts the .lrc files too, and so does the message when saving is done.</li>
+        <li>Settings &gt; Metadata &gt; Lyrics: "Find lyrics after encoding" opens Find Lyrics as soon as a CD rip or an .mkv's chapters finish encoding. It's off unless you turn it on.</li>
+        <li>Renaming files in Edit Metadata... now renames each track's .lrc lyrics file along with it, and no longer warns about it as a file that might go stale. A cue sheet, a playlist or a .lrc that doesn't belong to one track still asks first.</li>
+        <li>Connect to Discogs (Settings &gt; Metadata). Discogs now answers only signed-in apps, so release searches on Discogs need a free Discogs account, connected once: you sign in on discogs.com, and The Splitter keeps only an access token in your keychain, never your password. Until then, searches use MusicBrainz and say how to connect Discogs.</li>
+        <li>Loading a CD that MusicBrainz doesn't recognise by its disc ID, or can't check because MusicBrainz is busy, now searches MusicBrainz and Discogs for the album name the disc carries, so there are still releases to choose from. The status line says when they're search matches rather than exact ones.</li>
+        <li>When MusicBrainz says it's busy, The Splitter waits a few seconds and tries again, up to twice, before reporting it.</li>
+        <li>Settings has a new Artwork tab for artwork saving, artist logos and size limits, so the Metadata tab no longer runs off the bottom of the screen.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="1.0.0">
+      <h3><a href="#1.0.0">Version 1.0.0</a></h3>
+      <p class="meta"><time datetime="2026-11-29">November 29, 2026</time> · build 15</p>
+      <div class="notes">
+        <ul>
+        <li>Out of beta. This version doesn't stop working after a last day of use. The Beta Info tab in Settings is now Build Info: it shows the version, the day it was released and the bundled ffmpeg's version, with a Check for Updates button.</li>
+        <li>Saving tags in Edit Metadata... is much faster for FLAC files, especially on a network share. When the new tags fit in the space the old ones used, The Splitter now rewrites only the tags at the start of the file instead of copying the whole file, so a save that took ten seconds or more per file now takes a fraction of a second. Files whose tags don't fit are copied as before, with extra room left so the next edit fits.</li>
+        <li>Edit Metadata... can now set how many discs are in a set: Disc Number has an "of" box beside it, as on the main screen, so you can tag a selection of tracks as disc 1 of 3. The total is written the way each file already keeps it, and the Disc Number column shows it as "1 of 3".</li>
+        <li>The About window's copyright notice now says "© 2026 Scott Nichol", the person who makes The Splitter, in place of "Trendy West End", the name of the website it comes from.</li>
+        </ul>
+      </div>
+    </section>
+    <h2 class="group">Earlier betas</h2>
+    <section class="release" id="0.8.2">
+      <h3><a href="#0.8.2">Version 0.8.2</a></h3>
+      <p class="meta"><time datetime="2026-11-09">November 9, 2026</time> · build 14</p>
+      <div class="notes">
+        <ul>
+        <li>An Album Artist field, on the main screen and in Edit Metadata... Media servers such as Symphonia list an album under every name in its album artist (an album by "Nine Inch Nails, Boys Noize" appears under both) and look for the artist's photo in the album artist's folder, so the two can now differ: a classical album filed under its composer, or a collaboration filed under one band. On the main screen it's optional: left empty, the Artist is used, as before; filled in, it's written to every track and names the artist folder. In the editor, changing the Artist still changes the Album Artist on files where the two were the same.</li>
+        <li>Find Artist Logos finds artists with accented names, such as Björk. Online searches for an accented name, whether for an artist or an album, no longer come back empty.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.8.1">
+      <h3><a href="#0.8.1">Version 0.8.1</a></h3>
+      <p class="meta"><time datetime="2026-11-09">November 9, 2026</time> · build 13</p>
+      <div class="notes">
+        <ul>
+        <li>Find Artist Logos can save a logo and a photo for the same artist: pick one of each, and a new column beside the artist's name shows what will be saved. Artists that already have a photo are offered photos again too, so you can switch between Logo and Photo for them.</li>
+        <li>Find Artist Logos no longer fails to replace or remove an image on a drive without a Trash, such as a network share. The old file is deleted instead, as Finder does.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.8.0">
+      <h3><a href="#0.8.0">Version 0.8.0</a></h3>
+      <p class="meta"><time datetime="2026-11-08">November 8, 2026</time> · build 12</p>
+      <div class="notes">
+        <ul>
+        <li>Find Artist Logos. Tools &gt; Find Artist Logos... (Shift-Command-F) looks through your music library for artist folders without a logo, finds each artist's logos and photos on fanart.tv, and lets you pick one per artist. Logos are saved as logo.png and photos as artist.jpg in the artist's folder, the one that holds their album folders. Symphonia shows them for each artist: Odeion puts the logo in its Artists list and the photo on the artist's page. Needs a Look lists the artists still to do; All lists every artist, and Find Another replaces an image you already have (the old file goes to the Trash). Add your own free fanart.tv personal key in Settings &gt; Metadata for faster access to newly added images.</li>
+        <li>Use the artwork already in the album folder. When you rip the second disc of a set into the same folder, The Splitter finds the first disc's cover.jpg and offers to use it, with a full-size preview. Artwork used this way is kept as it is. If you encode over existing artwork anyway, you can now keep it, not only replace it or cancel.</li>
+        <li>A Composer field on the main screen and in Edit Metadata... On the main screen it's written to every track; in the editor it changes or clears the composer of the selected files.</li>
+        <li>Search for Artwork... no longer sometimes lists the same image twice when two releases share it.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.7.8">
+      <h3><a href="#0.7.8">Version 0.7.8</a></h3>
+      <p class="meta"><time datetime="2026-11-04">November 4, 2026</time> · build 11</p>
+      <div class="notes">
+        <ul>
+        <li>Choose how album artwork is saved. Settings &gt; Metadata &gt; Artwork saves it embedded in each track, as image files in the album folder (cover.jpg, folder.jpg, front.jpg or album.jpg), or both. Album Artwork Size shrinks artwork that's larger than the longest side and file size you set; otherwise the image is kept exactly as it was.</li>
+        <li>Search for Artwork... From the cover art's menu, see every front cover MusicBrainz and Discogs have for the album, with each image's real size and file size, and pick the one you want.</li>
+        <li>Artwork in Edit Metadata... Download, view or remove a folder's cover art. The editor shows which image files are already on disk and offers Match Artwork to Settings... when they differ from your settings.</li>
+        <li>Encoding without artwork now asks first, so an album isn't saved without its cover by accident.</li>
+        <li>Multi-disc releases ask which disc to use. When a release spans several discs, such as a set of CDs with a DVD, The Splitter asks which disc your file or CD is and preselects the one whose track count matches. Previously a DVD from such a set was given the first CD's song titles.</li>
+        <li>Loading a new file or disc clears the previous album's artist, title, year, genre, disc number and artwork, so they aren't written into the new one.</li>
+        <li>The track list automatically scrolls to display the track currently being read when ripping discs with long track lists.</li>
+        <li>In the Choose a release sheet, you can now double-click a release to choose it.</li>
+        <li>Beta extended. This beta works through December 31, 2026.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.7.1">
+      <h3><a href="#0.7.1">Version 0.7.1</a></h3>
+      <p class="meta"><time datetime="2026-10-10">October 10, 2026</time> · build 9</p>
+      <div class="notes">
+        <ul>
+        <li>Choose how tracks are named. Settings &gt; File Output &gt; File Names builds a file name from the track's disc and track number, title, artist and album: type / to insert one. Pick what spaces become, and whether single-disc releases carry a disc number. Names are kept safe for Mac, Linux and Windows disks and network shares, and long names are shortened evenly to fit.</li>
+        <li>Rename files from Edit Metadata... Tick "Rename files to match the file naming setting" and Save renames every file from its tags. The new names show in the list before you save.</li>
+        <li>Look up a release in Edit Metadata... Search MusicBrainz and Discogs from the editor and apply a release's titles, track numbers and album details to the files in one step. Track lengths are compared with the files so a wrong match or a wrong order stands out.</li>
+        <li>Drag files into order in Edit Metadata..., and play the start of any file to check which track it is.</li>
+        <li>Shows potentially missing audio files, based on the release's track information from MusicBrainz or Discogs.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.7">
+      <h3><a href="#0.7">Version 0.7</a></h3>
+      <p class="meta"><time datetime="2026-10-02">October 2, 2026</time></p>
+      <div class="notes">
+        <ul>
+        <li>In-app updates. The Splitter now checks for updates automatically or on demand. Future versions install with one click; this is the last one you'll need to download by hand.</li>
+        <li>Beta extended. This beta works through November 30, 2026.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="release" id="0.6">
+      <h3><a href="#0.6">Version 0.6</a></h3>
+      <p class="meta"></p>
+      <div class="notes">
+        <ul>
+        <li>ffmpeg 8.1.2 - bundled with the application, no need for external installation</li>
+        <li>cdparanoia III, release 10.2 - bundled with the application, no need for external installation</li>
+        <li>Settings Organization - settings options are now organized better by category</li>
+        <li>Cover Art Selection - fixed an issue where it may be difficult to open the context menu on the artwork well, clicking anywhere within the well now shows the context menu properly</li>
+        <li>Encoding Logs - Updated information in encoding logs to include versions of ffmpeg and cd-paranoia used during encoding</li>
+        <li>Open Source Licenses - with the open source libraries now bundled, we offer a comprehensive guide to what's installed and allow you to review all of the licensing that covers the installed packages</li>
+        </ul>
+      </div>
+    </section>
+    <footer><a href="https://trendywestend.com/the-splitter/">Back to The Splitter</a></footer>
+  </main>
+</body>
+</html>
