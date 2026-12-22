@@ -4,7 +4,7 @@
 The pages are made from the per-release HTML notes each app's repo already keeps
 ("<version> (<build>).html"), newest first, with the date of each release's git tag. The
 "Also new in …" recaps that patch notes carry are dropped, since every release has its own
-entry here.
+entry here. The newest release gets today's date if it isn't tagged yet.
 
     scripts/build-release-notes.py              # all products
     scripts/build-release-notes.py the-splitter # one
@@ -135,6 +135,9 @@ def releases(product):
         if not release["body"]:
             sys.exit(f"{product['name']} {release['version']}: no notes left after cleaning")
     found.sort(key=lambda r: (version_key(r["version"]), int(r["build"] or 0)), reverse=True)
+    # A release is tagged after its page is built, so the newest may have no tag yet.
+    if found and not found[0]["date"]:
+        found[0]["date"] = date.today().isoformat()
     return found
 
 
