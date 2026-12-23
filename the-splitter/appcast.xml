@@ -3,30 +3,31 @@
   <channel>
     <title>The Splitter</title>
     <item>
-      <title>1.2.6</title>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+      <title>1.3.0</title>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 18 Dec 2026 14:40:13 -0500</pubDate>
+      <pubDate>Wed, 23 Dec 2026 16:22:29 -0500</pubDate>
       <description><![CDATA[
         <ul>
-          <li>Sync Lines... times plain lyrics by hand. Play the track and press Return as each line starts, or B where a musical break begins; Delete takes back the last mark and plays from just before it. Once the last line is marked the lyrics are synced, ready to fine-tune line by line. It's in Find Lyrics... for tracks LRCLIB has only plain lyrics for, and in Edit Lyrics..., which now opens tracks with plain lyrics too.</li>
-          <li>Share to LRCLIB..., in the Find Lyrics... menu, sends the selected track's saved synced lyrics to LRCLIB, so other players looking the song up find them too. It shows exactly what will be sent first, says what LRCLIB already has, and won't send lyrics it already holds. Nothing about you is sent with them. Each share, and whether it worked, is added to the album's log, or to a new log when the album has none.</li>
-          <li>Lyrics timed or changed in The Splitter are marked as such in the file, with an [re:The Splitter] line at the top of the synced lyrics.</li>
-          <li>In Edit Lines, hold down a line's Earlier, Later, Shorter or Longer button to keep going: a tenth of a second at a time at first, then faster the longer you hold, so moving a break across a long intro takes seconds rather than dozens of clicks. One Undo takes back the whole hold.</li>
-          <li>Playing a track in Find Lyrics... or Edit Lyrics... no longer freezes the window or goes silent when a network share drops out: the track plays from a copy on this Mac. If a track still won't play, it's opened again, and a message says so if that fails too.</li>
-          <li>Fixed: saving the same song a second time, in an album on a network share, could fail with "was changed by something else since it was loaded".</li>
-          <li>Fixed: Edit Lyrics... could stay greyed out after a save until the folder was opened again, even for tracks with synced lyrics.</li>
-          <li>Also new in 1.2: Find Lyrics... looks up lyrics on LRCLIB from Edit Metadata... or after ripping or encoding, with synced lyrics that follow the song as it plays and Earlier and Later to line them up. A Lyrics column in Edit Metadata... shows which tracks have them. Connect to Discogs in Settings &gt; Metadata for Discogs release searches, and a CD MusicBrainz doesn't recognise is now looked up by its album name. (1.2.0)</li>
-          <li>Also new in 1.2: Fix synced lyrics a line at a time with Edit Lines in Find Lyrics... or Edit Lyrics...: move a line's start or end, play just that line, add a line or a musical break, change its words or take it out, with Undo and Revert. A rip can no longer lose its artwork if the album folder's cover.jpg is moved or deleted mid-rip. (1.2.1)</li>
+          <li>Choose which tracks to encode, from a CD or an .mkv file. Every track has a checkbox, and all are checked to start with. The tracks you choose keep their track numbers and file names, and the rest of the album folder is left alone.</li>
+          <li>The Splitter remembers your recent rips, even after it quits or the Mac restarts. Load the same CD or .mkv file again and its titles, album details, artwork and output folder come back, with a note of anything unfinished or missing from the output folder. Files you've since renamed or moved count as missing. Save Artwork puts back missing artwork without ripping again, and Start Over... forgets the setup but leaves your files alone. Settings &gt; File Output sets how many rips to remember, up to 20, or turns this off. Rips made with earlier versions aren't remembered.</li>
+          <li>Select Unfinished Tracks (Select Unfinished Chapters for an .mkv file) checks just the tracks that had problems, were never reached or are missing from the output folder. Clean the disc and rip those again, or carry on after a rip was cut short.</li>
+          <li>Secure ripping tells you when part of a damaged track couldn't be read. The track gets an orange warning, the summary says where to listen when the position is known, and the log records it. Before, a skipped spot could go unreported and the track could still get a green check.</li>
+          <li>Secure ripping gets past damaged spots that used to make it give up on a track. It spends up to 15 minutes on a damaged track, or longer on a very long one, then reads it the ordinary way and marks it with a warning.</li>
+          <li>A track that can't be read at all no longer ends the rip. It's marked in the track list and named in the summary and the log, and the rest of the disc is still ripped.</li>
+          <li>If the drive disconnects during a rip, which a damaged disc can cause, The Splitter waits up to a minute for it to come back, then reads that track again and carries on. If it doesn't come back, the log says what happened and which tracks weren't ripped.</li>
+          <li>Cancelling a secure rip no longer waits for the end of the track, and the status line says so as soon as you click. A drive stuck on a damaged spot can still take a while to respond.</li>
+          <li>Chapters encoded from an .mkv file get a green check as each one is saved.</li>
+          <li>Fixed: artwork files such as cover.jpg weren't saved if you cancelled a rip or the disc was lost partway. They're now saved as long as at least one track was finished, so the next disc of a set can use them.</li>
         </ul>
         <p>Lyrics come from LRCLIB, where its community adds them. Artist logos and photos come from fanart.tv, where its community adds them. Requires Apple Silicon and macOS 26.5 or later.</p>
       ]]></description>
       <enclosure
-          url="https://github.com/snichol67/the-splitter-updates/releases/download/v1.2.6-18/The-Splitter.dmg"
-          length="14336758"
+          url="https://github.com/snichol67/the-splitter-updates/releases/download/v1.3.0-19/The-Splitter.dmg"
+          length="14454925"
           type="application/octet-stream"
-          sparkle:edSignature="kISz6rXFoNvPUWPWOkBI2jgQWKD9B16ghuzusAmbY1vJL6qDt29HSMu9F5vx1Uu2GdmwT8OwXv+CaNtV8a1wCw==" />
+          sparkle:edSignature="ZnnLijK+T7ZlpXWXRdc1Iw3QqzasmpaqstuIjVMbDl5fP+w3Qfyin99OaUPCYHJUWarmdCpUbLUDupkA9igRCQ==" />
     </item>
   </channel>
 </rss>
